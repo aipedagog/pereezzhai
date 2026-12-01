@@ -36,7 +36,7 @@ Claude распакует, проверит структуру и положит
    - Windows: `%USERPROFILE%\.claude\skills\` (это `C:\Users\<ваш логин>\.claude\skills\`)
 3. Перезапустите Claude Code.
 
-Проверить, что встало: должен существовать файл `~/.claude/skills/pereezzhai/SKILL.md`.
+Проверить, что встало: должен существовать файл `~/.claude/skills/pereezzhai/SKILL.md`. А чтобы убедиться, что скилл срабатывает на ваших словах, пройдите шесть строк из `smoke-test.md` в этой же папке.
 
 ## Как пользоваться
 
